@@ -1,11 +1,15 @@
 {
   "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1016.0",
+    "@aws-sdk/lib-dynamodb": "^3.1016.0",
     "cors": "^2.8.6",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
   },
-  "name": "crud-teste",
+  "name": "puxada-back",
+  "type": "module",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "lambda.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node src/index.js"
